@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e88d4eefdb633f4f85611330f057ee5, type: 3}
+  m_Name: Level1_Intro
+  m_EditorClassIdentifier: 
+  dialogueLines:
+  - characterName: "\u8BF4\u4E66\u5148\u751F"
+    portrait: {fileID: 0}
+    position: 2
+    background: {fileID: 21300000, guid: 3be9fdbb3f413f045956dbfe9df3cca8, type: 3}
+    sentence: "\u5929\u7F61\u4E0D\u52A8\u5927\u6C5F\u6D41\uFF0C\u84EC\u84BF\u57CB\u5251\u5BA2\u884C\u79CB\u3002\u5E73\u751F\u4E0D\u6562\u8F7B\u56DE\u9996\uFF0C\u4E00\u7B11\u98CE\u6A2A\u5341\u56DB\u5DDE\u3002\u4F60\u4EEC\u9053\u8BF4\u7684\u662F\u8C01\uFF0C\u6B63\u662F\u5982\u4ECA\u7684\u9053\u4E3B\u201C\u5929\u7F61\u624B\u201D\uFF0C\u60F3\u5F53\u5E74\u2026\u2026"
+  - characterName: "\u8BF4\u4E66\u5148\u751F"
+    portrait: {fileID: 0}
+    position: 2
+    background: {fileID: 21300000, guid: 3be9fdbb3f413f045956dbfe9df3cca8, type: 3}
+    sentence: "\u65E0\u8DA3\u5F97\u5F88\uFF01\u8BF4\u70B9\u65B0\u9C9C\u4E8B\uFF0C\u4ECA\u65E5\u5D69\u5C71\u8BBA\u5251\uFF0C\u4F60\u4EEC\u89C9\u7740\uFF0C\u8C01\u4F1A\u8D62\uFF1F"
+  - characterName: "\u8BF4\u4E66\u5148\u751F"
+    portrait: {fileID: 0}
+    position: 2
+    background: {fileID: 21300000, guid: 3be9fdbb3f413f045956dbfe9df3cca8, type: 3}
+    sentence: "\u8981\u6211\u770B\uFF0C\u9053\u4E3B\u4E5F\u8BE5\u6362\u4EBA\u5F53\u5F53\u4E86\uFF0C\u6614\u65E5\u51CC\u9704\u90A3\u5996\u4EBA\u88AB\u201C\u5929\u7F61\u624B\u201D\u51FB\u8D25\uFF0C\u8BA9\u51FA\u9053\u4E3B\u4E4B\u4F4D\u3002\u5230\u73B0\u5728\uFF0C\u4E5F\u8BE5\u8BA9\u8D24\u4E86"
+  - characterName: "\u6211"
+    portrait: {fileID: 21300000, guid: de4b0a21907b5304ea2b038b4b090230, type: 3}
+    position: 0
+    background: {fileID: 21300000, guid: 3be9fdbb3f413f045956dbfe9df3cca8, type: 3}
+    sentence: "\uFF08\u8BA9\u8BA9\u8BA9\uFF0C\u54EA\u5929\u4E5F\u8BA9\u6211\u5F53\u5F53\u6B66\u6797\u9053\u4E3B\uFF0C\u79F0\u9738\u6B66\u6797\uFF0C\u5A01\u98CE\u516B\u9762\uFF0C\u6A2A\u626B\u5343\u4E07\u519B\uFF0C\u4E00\u5251\u52A8\u6C5F\u6E56\uFF0C\u96F7\u9706\u4E07\u94A7\u4E4B\u529B\uFF0C\u547C\u98CE\u5524\u96E8\u4E4B\u529F\uFF0C\u4EFB\u51ED\u6392\u5C71\u5012\u6D77\uFF0C\u6211\u81EA\u5CBF\u7136\u4E0D\u52A8\uFF0C\u53F7\u4EE4\u5929\u4E0B\uFF0C\u83AB\u6562\u4E0D\u4ECE\uFF0C\u4E00\u592B\u5F53\u5173\uFF0C\u4E07\u592B\u83AB\u5F00\uFF0C\u67AA\u6311\u654C\u519B\u6570\u5C06\uFF0C\u7EB5\u9A6C\u5173\u5C71\u5357\u5317\uFF0C\u6B63\u6240\u8C13\u201C\u4EF0\u5929\u5927\u7B11\u51FA\u95E8\u53BB\uFF0C\u6211\u8F88\u5C82\u662F\u84EC\u84BF\u4EBA\u201D\uFF0C\u8FD8\u6709\u4EC0\u4E48\u201C\u6EE1\u5802\u82B1\u9189\u4E09\u5343\u5BA2\uFF0C\u4E00\u5251\u971C\u5BD2\u5341\u56DB\u5DDE\u201D\uFF0C\u5230\u65F6\u5019\u2026\u2026\uFF09\u54CE\u54DF\uFF01"
+  - characterName: "\u6211"
+    portrait: {fileID: 21300000, guid: de4b0a21907b5304ea2b038b4b090230, type: 3}
+    position: 0
+    background: {fileID: 21300000, guid: 3be9fdbb3f413f045956dbfe9df3cca8, type: 3}
+    sentence: "\u522B\u6321\u8DEF\u4E86\uFF0C\u8BBA\u5251\u8981\u5F00\u59CB\u4E86\uFF01"
+  - characterName: "\u6211"
+    portrait: {fileID: 21300000, guid: de4b0a21907b5304ea2b038b4b090230, type: 3}
+    position: 0
+    background: {fileID: 21300000, guid: 3be9fdbb3f413f045956dbfe9df3cca8, type: 3}
+    sentence: "\uFF08\u597D\u5427\uFF0C\u6709\u4E9B\u4E8B\u60F3\u60F3\u5F97\u4E86\u3002\u8981\u662F\u5E08\u7236\u8FD8\u5728\uFF0C\u6211\u80AF\u5B9A\u5DF2\u7ECF\u5B66\u6210\u4E0B\u5C71\uFF0C\u73B0\u5728\u5C31\u662F\u540D\u52A8\u5929\u4E0B\u7684\u5927\u4FA0\u4E86\u2026\u2026\uFF09"
+  - characterName: 
+    portrait: {fileID: 0}
+    position: 0
+    background: {fileID: 21300000, guid: 4f2199932052c7a4d8cef1328fd40124, type: 3}
+    sentence: "\uFF08\u5D69\u5C71\u5C71\u9876\uFF09"
+  - characterName: "\u201C\u5929\u7F61\u624B\u201D "
+    portrait: {fileID: 0}
+    position: 0
+    background: {fileID: 21300000, guid: a9cec23f7e71df74b976803e4b7e19c2, type: 3}
+    sentence: "\u8BF8\u4F4D\u82F1\u96C4\u8C6A\u4FA0\uFF0C\u4ECA\u65E5\u8BBA\u5251\u5927\u4F1A\uFF0C\u5404\u6D3E\u9F50\u805A\u3002\u90A3\u4E48\u2026\u2026"
+  - characterName: "\uFF1F\uFF1F\uFF1F "
+    portrait: {fileID: 0}
+    position: 0
+    background: {fileID: 21300000, guid: a9cec23f7e71df74b976803e4b7e19c2, type: 3}
+    sentence: "\u5929\u547D\u6539\u6613\uFF0C\u65E7\u9053\u5C3D\u5E9F\u3002\u5DF2\u724C\u4E3A\u5175\uFF0C\u4EE5\u7B56\u4E3A\u5203\u3002\t"
+  - characterName: "\u6211"
+    portrait: {fileID: 21300000, guid: de4b0a21907b5304ea2b038b4b090230, type: 3}
+    position: 0
+    background: {fileID: 21300000, guid: a9cec23f7e71df74b976803e4b7e19c2, type: 3}
+    sentence: "\uFF1F\uFF1F\uFF1F\u4EC0\u4E48\u58F0\u97F3\uFF1F\t"
+  - characterName: "\u201C\u5929\u7F61\u624B\u201D "
+    portrait: {fileID: 0}
+    position: 0
+    background: {fileID: 21300000, guid: a9cec23f7e71df74b976803e4b7e19c2, type: 3}
+    sentence: "\u4ECA\u65E5\u8427\u67D0\u613F\u4E0E\u5404\u8DEF\u82F1\u96C4\u5207\u78CB\u2014\u2014"
+  - characterName: "\u6211"
+    portrait: {fileID: 21300000, guid: de4b0a21907b5304ea2b038b4b090230, type: 3}
+    position: 0
+    background: {fileID: 21300000, guid: a9cec23f7e71df74b976803e4b7e19c2, type: 3}
+    sentence: "\uFF1F\uFF1F\uFF1F"
+  - characterName: "\u6211"
+    portrait: {fileID: 21300000, guid: de4b0a21907b5304ea2b038b4b090230, type: 3}
+    position: 0
+    background: {fileID: 21300000, guid: a9cec23f7e71df74b976803e4b7e19c2, type: 3}
+    sentence: "\uFF08\u8FD9\u662F\u2026\u2026\u4E2D\u6691\u4E86\u5427\uFF0C\u522B\u662F\u4E2D\u90AA\u554A\uFF0C\u963F\u5F25\u9640\u4F5B\uFF0C\u5982\u6765\u4F5B\u7956\u3001\u4E5D\u5929\u5E94\u5143\u96F7\u58F0\u666E\u5316\u5929\u5C0A\u2026\u2026\uFF09"
+  - characterName: "\u6211"
+    portrait: {fileID: 21300000, guid: de4b0a21907b5304ea2b038b4b090230, type: 3}
+    position: 0
+    background: {fileID: 21300000, guid: a9cec23f7e71df74b976803e4b7e19c2, type: 3}
+    sentence: "\uFF08\u83AB\u4E0D\u662F\u2026\u2026\u8BDD\u672C\u6240\u8BF4\u7684\u2026\u2026\u5929\u8D50\u673A\u7F18\uFF01\u8FD9\u4E9B\u62DB\u6CD5\u2026\u2026\u90A3\u6211\u6709\u4EC0\u4E48\uFF09"
+  - characterName: "\u6211"
+    portrait: {fileID: 21300000, guid: de4b0a21907b5304ea2b038b4b090230, type: 3}
+    position: 0
+    background: {fileID: 21300000, guid: a9cec23f7e71df74b976803e4b7e19c2, type: 3}
+    sentence: "\uFF08\u539F\u6765\u5982\u6B64\u2026\u2026\u90A3\u8FB9\u7684\u5C0F\u5E08\u7236\uFF0C\u591A\u6709\u5F97\u7F6A\u4E86\uFF09\u5C0F\u5E08\u7236\uFF0C\u548C\u6211\u8FC7\u4E24\u62DB\uFF01\t\t\t\t\r"

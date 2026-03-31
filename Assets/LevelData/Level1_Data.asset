@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 413395e537390a94cb76ff72717fdcd1, type: 3}
+  m_Name: Level1_Data
+  m_EditorClassIdentifier: 
+  introDialogue: {fileID: 11400000, guid: abfc2dd52cddb3d4dbfca2c6fbb5fe12, type: 2}
+  bossName: "\u201C\u5C0F\u5E08\u7236\u201D"
+  bossMaxHp: 50
+  bossSprite: {fileID: 0}
+  winDialogue: {fileID: 11400000, guid: 557487a79e3e33041978be46f96d5844, type: 2}
+  loseDialogue: {fileID: 11400000, guid: 5f2a39f85515da24fb40bbb3067c42f9, type: 2}
